@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "lightrag": {
+      "command": "npx",
+      "args": ["-y", "lightrag-mcp@latest"],
+      "env": {
+        "LIGHTRAG_URL": "http://YOUR_LIGHTRAG_HOST:YOUR_PERSONAL_PORT",
+        "LIGHTRAG_API_KEY": ""
+      }
+    },
+    "lightrag-projects": {
+      "command": "npx",
+      "args": ["-y", "lightrag-mcp@latest"],
+      "env": {
+        "LIGHTRAG_URL": "http://YOUR_LIGHTRAG_HOST:YOUR_PROJECT_PORT",
+        "LIGHTRAG_API_KEY": "YOUR_API_KEY"
+      }
+    }
+  }
+}

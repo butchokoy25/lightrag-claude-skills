@@ -1,0 +1,6 @@
+# IDE config (may contain local server URLs)
+.cursor/
+
+# Sync marker files
+.lightrag-last-sync
+.lightrag-skills-sync
